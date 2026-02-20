@@ -26,5 +26,5 @@ Backend Integration
 
 LinkedIn: https://www.linkedin.com/in/souparnika-sajan-5bb0b4387?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
-<img src="https://github.com/user-attachments/assets/1e8966fa-19ae-4f89-98a1-00b56bce645f">
+<img src="https://github.com/user-attachments/assets/1e8966fa-19ae-4f89-98a1-00b56bce645f" width="200" hieght="200">
 
